@@ -46,6 +46,16 @@ python registry.py call github /user/repos
 - [200+ Free APIs](https://github.com/spinov001-art/awesome-free-apis-2026)
 - [API Secrets Scanner](https://github.com/spinov001-art/api-secrets-scanner)
 
+
+
+---
+
+## Author
+
+Built by Alex Spinov — production-grade web scrapers and data tools.
+
+- [88+ scrapers on Apify](https://apify.com/knotless_cadence) | Email: **spinov001@gmail.com**
+
 ## License
 
 MIT
