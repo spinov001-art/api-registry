@@ -2,7 +2,7 @@
 
 Track and call all your APIs from one config file. No more scattered .env files and forgotten credentials.
 
-[Read the full story →](https://dev.to/0012303/i-track-every-api-i-use-in-a-single-json-file-heres-my-system-46c5)
+[Read the full story →](https://github.com/spinov001-art/api-registry)
 
 ## Quick Start
 
